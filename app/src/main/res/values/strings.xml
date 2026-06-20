@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Lastazia Dickens - Contact Address Book</string>
+    <string name="Contacts">CONTACTS</string>
+    <string name="a_names">A</string>
+    <string name="contact_1">Abigail Adams</string>
+    <string name="contact_2">Amiracle Ganson</string>
+
+
+    <string name="contact1_name">Name: Abigail Adams</string>
+    <string name="contact1_phone">Phone Number: 252-986-1245</string>
+    <string name="contact1_address">Address: 101 Where St. Hello, NC 21563</string>
+    <string name="contact1_email">Email: AbiAdams@google.com</string>
+
+
+    <string name="contact2_name">Name: Amiracle Ganson</string>
+    <string name="contact2_phone">Phone Number: 919-828-2845</string>
+    <string name="contact2_address">Address: 101 Amour Lane Hello, NC 28259</string>
+    <string name="contact2_email">Email: AGanson@google.com</string>
+
+
+    <string name="btn_contact1">Details</string>
+    <string name="btn_contact2">Details</string>
+
+    <string name="btnBack1">Back</string>
+    <string name="btnBack2">Back</string>
+</resources>
